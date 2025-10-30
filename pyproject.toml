@@ -3,7 +3,7 @@ requires = ["hatchling", "hatch-vcs"]
 build-backend = "hatchling.build"
 
 [project]
-name = "supabase-mcp-server"
+name = "iflow-mcp_supabase-mcp-server"
 dynamic = ["version"]
 description = "Community Supabase MCP server that enables Cursor and Windsurf to end-to-end manage your Supabase project, execute SQL queries, and more."
 readme = "README.md"
