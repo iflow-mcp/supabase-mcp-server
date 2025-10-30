@@ -1,10 +1,10 @@
 [build-system]
-requires = ["hatchling", "hatch-vcs"]
+requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
 name = "iflow-mcp_supabase-mcp-server"
-dynamic = ["version"]
+version = "0.4.1"
 description = "Community Supabase MCP server that enables Cursor and Windsurf to end-to-end manage your Supabase project, execute SQL queries, and more."
 readme = "README.md"
 requires-python = ">=3.12"
@@ -45,12 +45,7 @@ packages = ["supabase_mcp"]
 [tool.uv]
 package = true
 
-[tool.hatch.version]
-source = "vcs"
-raw-options = { version_scheme = "no-guess-dev" }
 
-[tool.hatch.build.hooks.vcs]
-version-file = "supabase_mcp/_version.py"
 
 [project.scripts]
 supabase-mcp-server = "supabase_mcp.main:run_server"
